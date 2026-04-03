@@ -1,0 +1,79 @@
+/* Reset basique */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+/* Conteneur principal */
+.container {
+  background: white;
+  padding: 20px;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Titre */
+h1 {
+  text-align: center;
+}
+
+/* Input + bouton */
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Bouton ajouter */
+#addBtn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+/* Liste */
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding: 8px;
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+
+/* Boutons */
+li button {
+  margin-left: 5px;
+}
+
+li button:first-of-type {
+  background-color: orange;
+  color: white;
+}
+
+li button:last-of-type {
+  background-color: red;
+  color: white;
+}
+
+/* Filtres */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
